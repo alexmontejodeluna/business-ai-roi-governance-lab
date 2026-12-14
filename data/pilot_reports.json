@@ -1,0 +1,209 @@
+{
+  "synthetic_disclaimer": "100% synthetic 90-day pilot governance gate evaluations (seed=20261215).",
+  "thresholds": {
+    "min_accuracy": 0.85,
+    "max_p95_ms": 2000
+  },
+  "pilots": [
+    {
+      "pilot_id": "PILOT-DEF-03",
+      "offline_eval_accuracy": 0.9164,
+      "p95_latency_ms": 1116,
+      "gdpr_privacy_signoff": false,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": false,
+      "defect_type": "missing_gdpr_signoff"
+    },
+    {
+      "pilot_id": "PILOT-OK-07",
+      "offline_eval_accuracy": 0.9108,
+      "p95_latency_ms": 565,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "pilot_id": "PILOT-OK-02",
+      "offline_eval_accuracy": 0.9252,
+      "p95_latency_ms": 775,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "pilot_id": "PILOT-DEF-10",
+      "offline_eval_accuracy": 0.8872,
+      "p95_latency_ms": 1060,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": false,
+      "is_ready_expected": false,
+      "defect_type": "cost_overrun"
+    },
+    {
+      "pilot_id": "PILOT-OK-05",
+      "offline_eval_accuracy": 0.9086,
+      "p95_latency_ms": 1044,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "pilot_id": "PILOT-OK-10",
+      "offline_eval_accuracy": 0.8829,
+      "p95_latency_ms": 1077,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "pilot_id": "PILOT-DEF-05",
+      "offline_eval_accuracy": 0.8858,
+      "p95_latency_ms": 863,
+      "gdpr_privacy_signoff": false,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": false,
+      "defect_type": "missing_gdpr_signoff"
+    },
+    {
+      "pilot_id": "PILOT-DEF-04",
+      "offline_eval_accuracy": 0.8921,
+      "p95_latency_ms": 587,
+      "gdpr_privacy_signoff": false,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": false,
+      "defect_type": "missing_gdpr_signoff"
+    },
+    {
+      "pilot_id": "PILOT-OK-04",
+      "offline_eval_accuracy": 0.9297,
+      "p95_latency_ms": 1072,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "pilot_id": "PILOT-OK-09",
+      "offline_eval_accuracy": 0.8952,
+      "p95_latency_ms": 815,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "pilot_id": "PILOT-DEF-08",
+      "offline_eval_accuracy": 0.9264,
+      "p95_latency_ms": 816,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": false,
+      "cost_within_budget": true,
+      "is_ready_expected": false,
+      "defect_type": "missing_audit_log"
+    },
+    {
+      "pilot_id": "PILOT-DEF-06",
+      "offline_eval_accuracy": 0.9199,
+      "p95_latency_ms": 855,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": false,
+      "cost_within_budget": true,
+      "is_ready_expected": false,
+      "defect_type": "missing_audit_log"
+    },
+    {
+      "pilot_id": "PILOT-DEF-01",
+      "offline_eval_accuracy": 0.78,
+      "p95_latency_ms": 547,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": false,
+      "defect_type": "low_accuracy"
+    },
+    {
+      "pilot_id": "PILOT-OK-01",
+      "offline_eval_accuracy": 0.9551,
+      "p95_latency_ms": 614,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "pilot_id": "PILOT-DEF-09",
+      "offline_eval_accuracy": 0.9117,
+      "p95_latency_ms": 4800,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": false,
+      "defect_type": "latency_sla_breach"
+    },
+    {
+      "pilot_id": "PILOT-OK-08",
+      "offline_eval_accuracy": 0.9597,
+      "p95_latency_ms": 1330,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "pilot_id": "PILOT-DEF-07",
+      "offline_eval_accuracy": 0.8966,
+      "p95_latency_ms": 1231,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": false,
+      "cost_within_budget": true,
+      "is_ready_expected": false,
+      "defect_type": "missing_audit_log"
+    },
+    {
+      "pilot_id": "PILOT-DEF-02",
+      "offline_eval_accuracy": 0.81,
+      "p95_latency_ms": 569,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": false,
+      "defect_type": "low_accuracy"
+    },
+    {
+      "pilot_id": "PILOT-OK-06",
+      "offline_eval_accuracy": 0.9547,
+      "p95_latency_ms": 1105,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "pilot_id": "PILOT-OK-03",
+      "offline_eval_accuracy": 0.9036,
+      "p95_latency_ms": 949,
+      "gdpr_privacy_signoff": true,
+      "human_override_audit_log": true,
+      "cost_within_budget": true,
+      "is_ready_expected": true,
+      "defect_type": "clean"
+    }
+  ]
+}

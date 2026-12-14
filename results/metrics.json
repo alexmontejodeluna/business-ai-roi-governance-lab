@@ -1,0 +1,67 @@
+{
+  "workshop": "Gobernanza EU AI Act y Auditoría de ROI Real en Empresas (8 horas)",
+  "regulatory_baseline": [
+    "Regulation (EU) 2024/1689 (EU AI Act)",
+    "Regulation (EU) 2026/1744 (Digital Omnibus on AI, in force 27 Jul 2026)"
+  ],
+  "synthetic_disclaimer": "100% synthetic cases, pilot reports, and cost parameters (seed=20261215).",
+  "lab1_ai_act": {
+    "n_cases": 24,
+    "n_critical_prohibited_or_high_risk": 14,
+    "keyword_only_screening": {
+      "accuracy": 0.625,
+      "critical_missed": 9,
+      "critical_recall": 0.3571
+    },
+    "structured_ai_act_triage": {
+      "accuracy": 1.0,
+      "critical_missed": 0,
+      "critical_recall": 1.0
+    }
+  },
+  "lab2_roi": {
+    "n_projects": 18,
+    "n_profitable": 12,
+    "n_roi_traps": 6,
+    "naive_hours_times_rate": {
+      "projects_approved": 18,
+      "false_go_traps_approved": 6,
+      "trap_false_go_rate": 1.0,
+      "apparent_annual_value_eur": 736392.0
+    },
+    "audited_tco_plus_hitl": {
+      "projects_approved": 12,
+      "false_go_traps_approved": 0,
+      "trap_false_go_rate": 0.0,
+      "audited_annual_net_value_eur": 405685.61
+    },
+    "trap_overstatement_eur": 134881.79
+  },
+  "lab3_pilot_gate": {
+    "n_pilots": 20,
+    "n_production_ready": 10,
+    "n_should_block": 10,
+    "strategies": {
+      "accuracy_only_gate": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 8,
+        "tn": 10,
+        "recall": 0.2,
+        "precision": 1.0,
+        "fpr": 0.0,
+        "f1": 0.3333
+      },
+      "full_governance_release_gate": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fpr": 0.0,
+        "f1": 1.0
+      }
+    }
+  }
+}

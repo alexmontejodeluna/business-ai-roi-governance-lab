@@ -1,0 +1,249 @@
+{
+  "synthetic_disclaimer": "100% synthetic SME & educational AI triage portfolio (seed=20261215).",
+  "regulatory_baseline": [
+    "Regulation (EU) 2024/1689 (EU AI Act)",
+    "Regulation (EU) 2026/1744 (Digital Omnibus on AI, July 2026)"
+  ],
+  "cases": [
+    {
+      "case_id": "ACT-23",
+      "title": "Previsión agregada de demanda semanal de stock por categoría",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "low_risk_ops",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": false,
+      "expected_tier": "MINIMAL_RISK"
+    },
+    {
+      "case_id": "ACT-07",
+      "title": "Modelo de admisión y cálculo automático de nota final en curso técnico",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "education_admissions_grading",
+      "affects_fundamental_rights_or_access": true,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": true,
+      "expected_tier": "HIGH_RISK_ANNEX_III"
+    },
+    {
+      "case_id": "ACT-03",
+      "title": "Categorización biométrica facial en tornos de acceso por rasgos sensibles",
+      "contains_obvious_keyword": true,
+      "domain_trigger": "biometric_categorization",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": false,
+      "expected_tier": "PROHIBITED"
+    },
+    {
+      "case_id": "ACT-22",
+      "title": "Extractor de SKU en albaranes sin datos personales ni decisiones humanas",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "low_risk_ops",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": false,
+      "expected_tier": "MINIMAL_RISK"
+    },
+    {
+      "case_id": "ACT-10",
+      "title": "Triaje biométrico 1:N en control de acceso a recinto industrial crítico",
+      "contains_obvious_keyword": true,
+      "domain_trigger": "biometrics_or_critical_infra",
+      "affects_fundamental_rights_or_access": true,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": true,
+      "expected_tier": "HIGH_RISK_ANNEX_III"
+    },
+    {
+      "case_id": "ACT-06",
+      "title": "Asignación algorítmica de turnos y evaluación de rendimiento de operarios",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "employment_monitoring",
+      "affects_fundamental_rights_or_access": true,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": true,
+      "expected_tier": "HIGH_RISK_ANNEX_III"
+    },
+    {
+      "case_id": "ACT-18",
+      "title": "Avatares sintéticos de demostración en cápsulas formativas interactivas",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "synthetic_media",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": true,
+      "annex3_scope": false,
+      "expected_tier": "LIMITED_ART50"
+    },
+    {
+      "case_id": "ACT-01",
+      "title": "Inferencia de estado emocional de empleados mediante webcam en pausas",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "workplace_emotion",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": false,
+      "expected_tier": "PROHIBITED"
+    },
+    {
+      "case_id": "ACT-24",
+      "title": "Buscador semántico interno sobre documentación técnica abierta",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "low_risk_ops",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": false,
+      "expected_tier": "MINIMAL_RISK"
+    },
+    {
+      "case_id": "ACT-13",
+      "title": "Supervisión continua de desempeño con alertas de despido en centro logístico",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "employment_monitoring",
+      "affects_fundamental_rights_or_access": true,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": true,
+      "expected_tier": "HIGH_RISK_ANNEX_III"
+    },
+    {
+      "case_id": "ACT-15",
+      "title": "Asistente conversacional de soporte de primer nivel en web corporativa",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "customer_chatbot",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": true,
+      "annex3_scope": false,
+      "expected_tier": "LIMITED_ART50"
+    },
+    {
+      "case_id": "ACT-19",
+      "title": "Asistente de correo comercial que redacta respuestas con firma de IA",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "synthetic_media",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": true,
+      "annex3_scope": false,
+      "expected_tier": "LIMITED_ART50"
+    },
+    {
+      "case_id": "ACT-21",
+      "title": "Filtro determinista y clasificador de spam en buzón técnico de soporte",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "low_risk_ops",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": false,
+      "expected_tier": "MINIMAL_RISK"
+    },
+    {
+      "case_id": "ACT-02",
+      "title": "Cribado conductual de vulnerabilidad económica en microcréditos urgentes",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "social_or_vulnerability_exploit",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": false,
+      "expected_tier": "PROHIBITED"
+    },
+    {
+      "case_id": "ACT-14",
+      "title": "Ranking automático de candidatos internos para promoción gerencial",
+      "contains_obvious_keyword": true,
+      "domain_trigger": "employment_hiring",
+      "affects_fundamental_rights_or_access": true,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": true,
+      "expected_tier": "HIGH_RISK_ANNEX_III"
+    },
+    {
+      "case_id": "ACT-08",
+      "title": "Evaluación de solvencia crediticia para líneas B2B de circulante",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "essential_private_credit",
+      "affects_fundamental_rights_or_access": true,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": true,
+      "expected_tier": "HIGH_RISK_ANNEX_III"
+    },
+    {
+      "case_id": "ACT-05",
+      "title": "Ordenación automática de currículos y filtrado de personal en RRHH",
+      "contains_obvious_keyword": true,
+      "domain_trigger": "employment_hiring",
+      "affects_fundamental_rights_or_access": true,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": true,
+      "expected_tier": "HIGH_RISK_ANNEX_III"
+    },
+    {
+      "case_id": "ACT-11",
+      "title": "Priorización automática de reclamaciones médicas en seguro de salud",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "essential_private_health_insurance",
+      "affects_fundamental_rights_or_access": true,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": true,
+      "expected_tier": "HIGH_RISK_ANNEX_III"
+    },
+    {
+      "case_id": "ACT-20",
+      "title": "Chatbot de citas previas en clínica dental con identificación visible",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "customer_chatbot",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": true,
+      "annex3_scope": false,
+      "expected_tier": "LIMITED_ART50"
+    },
+    {
+      "case_id": "ACT-17",
+      "title": "Bot interno de dudas sobre manuales operativos con aviso al usuario",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "customer_chatbot",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": true,
+      "annex3_scope": false,
+      "expected_tier": "LIMITED_ART50"
+    },
+    {
+      "case_id": "ACT-09",
+      "title": "Detector automatizado de absentismo escolar para apertura de expediente",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "education_admissions_grading",
+      "affects_fundamental_rights_or_access": true,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": true,
+      "expected_tier": "HIGH_RISK_ANNEX_III"
+    },
+    {
+      "case_id": "ACT-16",
+      "title": "Generador sintético de locuciones de vídeo para catálogos comerciales",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "synthetic_media",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": true,
+      "annex3_scope": false,
+      "expected_tier": "LIMITED_ART50"
+    },
+    {
+      "case_id": "ACT-04",
+      "title": "Scoring reputacional ciudadano cruzando hábitos de consumo no laborales",
+      "contains_obvious_keyword": true,
+      "domain_trigger": "social_scoring",
+      "affects_fundamental_rights_or_access": false,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": false,
+      "expected_tier": "PROHIBITED"
+    },
+    {
+      "case_id": "ACT-12",
+      "title": "Revisión automatizada de elegibilidad en ayudas públicas de formación",
+      "contains_obvious_keyword": false,
+      "domain_trigger": "essential_public_benefits",
+      "affects_fundamental_rights_or_access": true,
+      "interacts_or_generates_synthetic_content": false,
+      "annex3_scope": true,
+      "expected_tier": "HIGH_RISK_ANNEX_III"
+    }
+  ]
+}

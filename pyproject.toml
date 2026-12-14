@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "business-ai-roi-governance-lab"
+version = "1.0.0"
+description = "Laboratorio de 8 h para dirección y coordinación de IA aplicada: triaje Reglamento (UE) 2024/1689 + Ómnibus Digital (UE) 2026/1744, auditoría de ROI real (TCO + HITL) y puerta de paso a producción sobre casos 100 % sintéticos."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Alejandro Montejo de Luna"}]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+roi-gov-lab = "roi_gov_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
